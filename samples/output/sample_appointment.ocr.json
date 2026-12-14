@@ -1,0 +1,96 @@
+{
+  "source_image": "sample_appointment.png",
+  "engine": "rapidocr-onnxruntime",
+  "block_count": 8,
+  "blocks": [
+    {
+      "order": 1,
+      "text": "APPOINTMENT NOTE",
+      "bbox": [
+        128,
+        118,
+        1039,
+        177
+      ],
+      "confidence": 0.9749
+    },
+    {
+      "order": 2,
+      "text": "Patient: Nick Santiago",
+      "bbox": [
+        121,
+        301,
+        781,
+        372
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "order": 3,
+      "text": "Clinic: Asaka Satellite Hospital",
+      "bbox": [
+        123,
+        411,
+        1029,
+        472
+      ],
+      "confidence": 0.9982
+    },
+    {
+      "order": 4,
+      "text": "Date: Monday February 8, 2027",
+      "bbox": [
+        122,
+        517,
+        1069,
+        576
+      ],
+      "confidence": 0.9837
+    },
+    {
+      "order": 5,
+      "text": "Time: 9:30 AM",
+      "bbox": [
+        122,
+        619,
+        553,
+        676
+      ],
+      "confidence": 0.9774
+    },
+    {
+      "order": 6,
+      "text": "Reason: Monthly check-up",
+      "bbox": [
+        119,
+        719,
+        909,
+        788
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "order": 7,
+      "text": "Bring: Insurance card and medicine list",
+      "bbox": [
+        123,
+        824,
+        1302,
+        891
+      ],
+      "confidence": 0.9929
+    },
+    {
+      "order": 8,
+      "text": "Note: Arrive 15 minutes early.",
+      "bbox": [
+        119,
+        926,
+        1014,
+        995
+      ],
+      "confidence": 0.9972
+    }
+  ],
+  "full_text": "APPOINTMENT NOTE\nPatient: Nick Santiago\nClinic: Asaka Satellite Hospital\nDate: Monday February 8, 2027\nTime: 9:30 AM\nReason: Monthly check-up\nBring: Insurance card and medicine list\nNote: Arrive 15 minutes early."
+}
