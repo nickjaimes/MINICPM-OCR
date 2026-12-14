@@ -1,0 +1,107 @@
+{
+  "source_image": "sample_invoice.png",
+  "engine": "rapidocr-onnxruntime",
+  "block_count": 9,
+  "blocks": [
+    {
+      "order": 1,
+      "text": "INVOICE N0. 2026-001",
+      "bbox": [
+        128,
+        119,
+        1110,
+        178
+      ],
+      "confidence": 0.9481
+    },
+    {
+      "order": 2,
+      "text": "SAFWAY SUPPLY CO.",
+      "bbox": [
+        120,
+        307,
+        803,
+        365
+      ],
+      "confidence": 0.9713
+    },
+    {
+      "order": 3,
+      "text": "Date: December 15, 2026",
+      "bbox": [
+        124,
+        415,
+        898,
+        465
+      ],
+      "confidence": 0.9818
+    },
+    {
+      "order": 4,
+      "text": "Item: Elevator Panel A - Qty 2 - 4500 yen",
+      "bbox": [
+        118,
+        508,
+        1350,
+        581
+      ],
+      "confidence": 0.9898
+    },
+    {
+      "order": 5,
+      "text": "Item: Safety Gloves - Qty 10 - 1200 yen",
+      "bbox": [
+        119,
+        617,
+        1313,
+        683
+      ],
+      "confidence": 0.9938
+    },
+    {
+      "order": 6,
+      "text": "Subtotal: 5700 yen",
+      "bbox": [
+        120,
+        719,
+        691,
+        788
+      ],
+      "confidence": 0.9959
+    },
+    {
+      "order": 7,
+      "text": "Tax: 570 yen",
+      "bbox": [
+        117,
+        823,
+        502,
+        893
+      ],
+      "confidence": 0.9963
+    },
+    {
+      "order": 8,
+      "text": "TOTAL: 6270 yen",
+      "bbox": [
+        119,
+        926,
+        687,
+        997
+      ],
+      "confidence": 0.9893
+    },
+    {
+      "order": 9,
+      "text": "Thank you for your order.",
+      "bbox": [
+        120,
+        1034,
+        878,
+        1098
+      ],
+      "confidence": 0.9962
+    }
+  ],
+  "full_text": "INVOICE N0. 2026-001\nSAFWAY SUPPLY CO.\nDate: December 15, 2026\nItem: Elevator Panel A - Qty 2 - 4500 yen\nItem: Safety Gloves - Qty 10 - 1200 yen\nSubtotal: 5700 yen\nTax: 570 yen\nTOTAL: 6270 yen\nThank you for your order."
+}
