@@ -1,0 +1,3 @@
+Pillow
+rapidocr-onnxruntime
+# MiniCPM engine (capable machines only): torch, transformers
